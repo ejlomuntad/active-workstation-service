@@ -29,8 +29,8 @@ The Windows module utilizes a PowerShell loop to interface with the `WScript.She
    ```powershell
    powershell.exe -ExecutionPolicy Bypass -File ".\ActiveService-Windows.ps1"
 
-### 🍎 macOS (Shell Script)
-**File:** `ActiveService-macOS.sh`
+### 🍎 macOS (Shell Script) (soon)
+**File:** `----`
 
 The macOS module leverages the native `caffeinate` utility, a built-in Apple power management framework.
 * **How it works:** By executing with the `-id` flags, the script creates a 'system assertion' that prevents the CPU from idling and the display from dimming. This is the most stable and "Apple-approved" method to maintain activity.
@@ -44,6 +44,34 @@ The macOS module leverages the native `caffeinate` utility, a built-in Apple pow
 4. Execute:
    ```Bash
    ./ActiveService-macOS.sh
+
+---
+## 🛠️ Easy Setup (No Coding Required)
+
+If you are not a developer and just want to keep your computer awake, follow these simple steps:
+
+### 🪟 For Windows Users
+1. **Download:** Click on the `ActiveService-Windows.ps1` file above.
+2. **Save to Desktop:** Click the **Download Raw File** button (top right icon that looks like a downward arrow) and save it to your Desktop.
+3. **Run:** * Right-click the file on your Desktop.
+   * Select **Run with PowerShell**.
+   * *If a blue window stays open, it is working!*
+4. **Stop:** Simply close the PowerShell window to allow your computer to sleep again.
+
+---
+
+### 🍎 For macOS Users (soon)
+1. **Download:** Click on the `----` file above.
+2. **Save to Desktop:** Click the **Download Raw File** button and save it to your Desktop.
+3. **Set Permissions:** * Open **Terminal** (Press `Cmd + Space` and type "Terminal").
+   * Type `chmod +x ` (make sure there is a space after the 'x').
+   * Drag the file from your Desktop into the Terminal window and press **Enter**.
+4. **Run:** * Drag the file into the Terminal window again and press **Enter**.
+5. **Stop:** Press `Ctrl + C` or close the Terminal window.
+
+---
+
+> **💡 Note for everyone:** These scripts work by mimicking activity. As long as the terminal window is open, your computer will stay awake and your status (in apps like Teams or Slack) will remain "Active."
 
 ---
 ## ⚙️ Technical Comparison
